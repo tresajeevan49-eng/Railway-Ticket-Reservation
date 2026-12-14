@@ -63,6 +63,6 @@ pipeline {
 
         failure {
             echo 'Railway Reservation Build Failed!'
-        },
+        }
     }
 }
